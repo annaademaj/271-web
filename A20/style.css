@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+header, .parent{
+    display: flex;
+    padding: 30px 50px;
+    justify-content: space-between;
+}
+.main1 h3, .parent h3{
+    font-size: 24px;
+    font-weight: 600;
+}                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
+.main1 p, .parent p{
+    font-weight: 400;
+    font-size: 16px;
+    color: #95A3B4;
+    margin-top: 11px;
+}   
+.foto{
+    width: 62px;
+    border-radius: 200px;
+}
+.main2 img{
+    margin-left: 20px;
+}
+.box1{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.netflix{
+    display: flex;
+    justify-content: space-between;
+    width: 500px;
+    align-items: center;
+    box-shadow: 9px 9px 21px -3px rgba(179,179,179,0.75);
+    border-radius: 10px;
+    padding: 5px 15px;
+}
+.price{
+    color: red;
+}
+.box2{
+    background-color: #0B69FF;
+    color: white;
+    width: 40%;
+    border-radius: 15px;
+    padding: 20px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.left h3{
+    font-weight: 500;
+    margin-bottom: 15px;
+
+}
+.left span{
+    font-size: 36px;
+    font-weight: 600;
+    
+}
+.left button{
+    font-family: poppins;
+    font-weight: 400;
+    font-size: 14px;
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 7px;
+    padding: 7px 6px;
+    color: white;
+    margin-left: 10px;
+}
+.right p{
+    color: white;
+    font-size: 14px;
+}
+.top, .bottom{
+    display: flex    ;
+}

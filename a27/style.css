@@ -1,0 +1,21 @@
+div{
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+}
+/* div:hover */
+ /* :hover - eshte nje pseudo - class sepse ndryshimi ndodh ne komplet divin kur bejme hover */
+ p::first-letter{
+    background-color: red;
+    color: white;
+ }
+ /* psuedo element bejn ndryshim vetem mrenda eloementit brenda tagut  */
+ p::first-line{
+    background-color: blueviolet;
+ }
+ p::before{
+    content: "Anna❤ ";
+ }
+ p::after{
+    content: "❤🤍💔💕💞💗💖💘🧡";
+ }

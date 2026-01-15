@@ -1,0 +1,31 @@
+.main{
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    border-radius: 15px;
+}
+@media screen and (max-width:1023px){
+    .main{
+        background-color: blue;
+        width: 700px;
+        height: 350px;
+
+    }
+}
+@media screen and (max-width:767px){
+    .main{
+        background-color: blueviolet;
+        border-radius: 50px;
+
+        margin: 70px;
+    }
+}
+/* telefoni - 0px deri 767 */
+/* tablet - 768 deri ne 1023px */
+/* 1023px e te nelte jane per laptop dhe pc */
+/* 0-767- e merr ngjyren blueviolet */
+/* 767-1022-e merr t kaltert */
+/* 1023+ e merr te zez */
+/* kur jem tu punu me max width e marim 
+fillimisht screen me px ma t mdhaj se 
+perndryshe i mbishkun ato me px te vegjel */

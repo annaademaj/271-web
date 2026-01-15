@@ -1,0 +1,9 @@
+li{
+    color: rgb(78, 136, 224);
+}
+ul li{
+    color: rgb(206, 78, 116);
+}
+ol li{
+    color: blue;
+}

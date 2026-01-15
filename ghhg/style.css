@@ -1,0 +1,22 @@
+h1{
+    color: purple;
+    background-color: red;
+}
+div p{
+    border: 2px solid blue;
+}
+p:first-child{
+    background-color: purple;
+}
+p:last-child{
+    background-color: red;
+}
+p:first-line{
+    background-color: rgb(10, 121, 219);
+}
+p:nth-child(3){
+background-color: rgb(20, 220, 80);
+}
+p:nth-last-child(even){
+    background-color: rgb(220, 118, 220);
+}

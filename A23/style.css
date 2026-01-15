@@ -1,0 +1,115 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:radial-gradient(circle at center,#000010 0%,#000 70%);
+    font-family:Poppins,Arial,sans-serif;
+  }
+
+  /* --- glowing animated background particles --- */
+  body::before{
+    content:"";
+    position:absolute;
+    width:300%;
+    height:300%;
+    background:
+      radial-gradient(circle,#00ffff40 2px,transparent 3px),
+      radial-gradient(circle,#ff00ff40 2px,transparent 3px),
+      radial-gradient(circle,#ffff0040 2px,transparent 3px);
+    background-size:120px 120px;
+    animation:movebg 20s linear infinite;
+    opacity:.2;
+  }
+  @keyframes movebg{
+    from{transform:translate(0,0);}
+    to{transform:translate(-300px,-300px);}
+  }
+
+  .container{
+    width:220px;height:220px;
+    display:flex;flex-wrap:wrap;
+    position:relative;
+    perspective:1000px;
+  }
+
+  .square{
+    width:110px;height:110px;
+    transform-origin:center;
+    transition:transform 1s ease,box-shadow .6s;
+    box-shadow:0 0 20px rgba(255,255,255,.15);
+    border-radius:6px;
+  }
+  .red{background:linear-gradient(135deg,#ff004c,#ff5e00);}
+  .blue{background:linear-gradient(135deg,#0077ff,#00d4ff);}
+  .yellow{background:linear-gradient(135deg,#ffff00,#ff9900);}
+  .green{background:linear-gradient(135deg,#00ff7f,#00ffa5);}
+
+  .text{
+    position:absolute;
+    top:50%;left:50%;
+    transform:translate(-50%,-50%) scale(.6);
+    font-size:30px;font-weight:900;
+    letter-spacing:1px;
+    color:#fff;
+    text-shadow:0 0 15px #0ff,0 0 25px #f0f;
+    opacity:0;
+    transition:opacity 1s ease,transform 1s ease;
+  }
+
+  /* --- pulsating neon text --- */
+  @keyframes glow{
+    0%,100%{text-shadow:0 0 20px #0ff,0 0 40px #f0f;}
+    50%{text-shadow:0 0 40px #ff0,0 0 80px #f0f;}
+  }
+
+  /* --- explosion circle behind --- */
+  .container::after{
+    content:"";
+    position:absolute;
+    width:0;height:0;
+    border-radius:50%;
+    background:radial-gradient(circle,rgba(255,255,255,.3) 0%,transparent 80%);
+    top:50%;left:50%;
+    transform:translate(-50%,-50%);
+    transition:all 0.8s ease;
+    z-index:-1;
+  }
+
+  /* --- HOVER EFFECT --- */
+  .container:hover{
+    transform:rotateX(25deg) rotateY(25deg) scale(1.05);
+  }
+  .container:hover .red,.container:hover .yellow{
+    transform:translateX(-160px) rotateY(200deg) scale(1.1);
+    box-shadow:0 0 50px #ff004c,0 0 90px #ffae00;
+  }
+  .container:hover .blue,.container:hover .green{
+    transform:translateX(160px) rotateY(-200deg) scale(1.1);
+    box-shadow:0 0 50px #00e0ff,0 0 90px #00ffa5;
+  }
+  .container:hover .text{
+    opacity:1;
+    transform:translate(-50%,-50%) scale(1);
+    animation:glow 1.5s infinite;
+  }
+  .container:hover::after{
+    width:500px;height:500px;opacity:1;
+  }
+
+  /* --- Sparkle ring --- */
+  .ring{
+    position:absolute;
+    top:50%;left:50%;
+    width:280px;height:280px;
+    transform:translate(-50%,-50%);
+    border:3px dashed rgba(255,255,255,.2);
+    border-radius:50%;
+    animation:ringspin 10s linear infinite;
+  }
+  @keyframes ringspin{
+    from{transform:translate(-50%,-50%) rotate(0deg);}
+    to{transform:translate(-50%,-50%) rotate(360deg);}
+  }

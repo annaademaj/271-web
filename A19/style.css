@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+    height: 100vh;
+    /* vh - view height (view port) */
+    width: 100%;
+    background-color: rgb(255, 112, 231);
+    display: flex;
+    /* align-items: center; */
+    /* aling items vlen vertikalisht */
+    /* align-items: flex-start; */
+     /* justify-content: center; */
+     /* justify-content: vlen per horizontalisht; */
+     align-items: flex-end;
+     /* justify-content: flex-start; */
+     justify-content: space-between;
+     /* space between vendos hapsri mes elemneteve */
+    justify-content: space-evenly;
+    /* SPACE EVENLY hapsir te njejt me gjdo elementi n faqe */
+    justify-content: space-around;
+    /* space around jep hapsir anash sa gjysa qe osht ne mes  */
+    align-items: stretch;
+    /* flex-direction: row; */
+    flex-direction: column;
+    /* flex-direction: column ather align vlen per horizontalisht e justify contect vlen per vertikalisht; */
+}
+.box1{
+    width: 40%;
+    height: 50%;
+    background-color: rgb(124, 63, 106);
+}
+.box2{
+    width: 40%;
+    height: 50%;
+    background-color: rgb(177, 37, 182);
+}

@@ -1,0 +1,23 @@
+.main{
+    border: 5px solid;
+    border-color: black;
+    width: 500px;
+    ma
+}
+.box1{
+    border: 1px solid;
+    border-color: black;
+    width: 200px;
+    padding-left: 100px;
+    margin-bottom: 50px;
+    margin-left: 50px;
+    
+}
+.box2{
+    border: 1px solid;
+    border-color: black;
+    width: 200px;
+    padding-left: 100px;
+    margin-left: 50px;
+   
+}

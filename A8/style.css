@@ -1,0 +1,23 @@
+
+*
+{ 
+    margin: 0px;
+    /* margin- jane hapsirat jasht elementit */
+ 
+}
+div{
+    background-color: rgb(231, 7, 186);
+      
+    margin-left: 50px;
+    margin-top: 50px;
+    margin-right: 50px;
+    /* padding osht hapsira mrenda elementit */
+    padding: 50px;
+    padding-left: 150px;
+    padding-bottom: 200px;
+/* border: 20px solid rgb(118, 11, 74); */
+/* border: 20px dashed rgb(118, 11, 74);} */
+border: 10px dotted yellow;
+/* margin: 30px 50px 100px 40px;
+margin: top right bootom left; */
+}

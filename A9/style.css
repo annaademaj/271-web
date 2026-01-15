@@ -1,0 +1,12 @@
+div{
+    padding: 100px;
+    background-color: blue;
+    border: 10px solid;
+    border-color: rgb(255, 0, 0);
+    width: 200px;
+    display: inline-block;
+    height: 200px;
+}
+.first{
+    margin-left: 600px;
+}

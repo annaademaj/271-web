@@ -1,0 +1,31 @@
+:root{
+    --white: #fff;
+    --lightred: rgb( 79, 20, 20);
+    --darkred: red;
+    --darkblue: blue;
+    --darkgreen: green;
+    --purple: purple;
+    --orange: orange;
+    --yellow: yellow;
+    --black: black;
+}
+
+
+
+div{
+    width: 200px;
+    height: 200px;
+    background-image: linear-gradient(red,green,blue );
+    background-image: radial-gradient(pink,purple,white);
+    background-image: radial-gradient(to bottom right pink,white);
+    background-image: url(https://photo-works.net/images/europe-landscape-photo-edited.jpg);
+    background-size: cover;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    border: 2px solid red;
+}
+p{
+    color: var(--lightred);
+    background-color: var(--darkred);
+}

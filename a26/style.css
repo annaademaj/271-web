@@ -1,0 +1,54 @@
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    padding: 0px 50px;
+    background-color: rgb(100, 99, 99);
+}
+.folder{
+    background-color: black;
+    display: flex;
+    height: 100px;
+    align-items: center;
+    justify-content: space-around;
+    position: absolute;
+    width: 1910px;
+    bottom: 0%;
+    
+    
+}
+.box1{
+    background-color: rgb(144, 144, 144);
+    height: 600px;
+    width: 300px;
+    margin-top: 50px;
+    margin-left: 70px;
+}
+.box2{
+    background-color: rgb(144, 144, 144);
+    height: 600px;
+    width: 300px;
+    margin-top: 50px;
+    margin-left: 70px;
+}
+.box3{
+    background-color: rgb(144, 144, 144);
+    height: 600px;
+    width: 300px;
+    margin-top: 50px;
+    margin-right: 70px;
+
+}
+.main{
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+@media screen and (max-width:767px)
+    .main{
+        background-color: blueviolet;
+        border-radius: 50px;
+
+        margin: 70px;
+    }

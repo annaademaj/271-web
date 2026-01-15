@@ -1,0 +1,25 @@
+button{
+    background-color: maroon;
+    color: white;
+    border: 1px solid maroon;
+    border-radius: 200px;
+    width: 130px;
+    height: 50px;
+    transition: .5s ease;
+    transform: translate(20px,50px);
+    transform: rotate(30deg);
+    transform: scale(1) translate(20px,50px);
+}
+button:hover{
+    background-color: white;
+    border-color: maroon;
+    color: maroon;
+    transition: .5s ease;
+    transition-delay: 2s;
+    transform: scale(1.5);
+    /* ease - ja nis transition kadale edhe kryhet kadale */
+    /* ease-in - ja nis kadale kryhet shpejt */
+    /* ease-out - kryhet kadale */
+    /* ease-in-out - ja nis kadale tona vazhdon shpejt dhe kryhet kadale */
+    /* lineare - qe e ka shpejtsin e njejt gjeth */
+}
